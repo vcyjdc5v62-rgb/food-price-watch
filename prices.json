@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04",
+  "fetched_at": "2026-12-05",
   "items": [
     {
       "category": "米・穀物",
@@ -58,7 +58,7 @@
     {
       "category": "飲料",
       "jan_code": "4902102042970",
-      "name": "あすつく 送料無料 コカ・コーラ 缶 500ml×1ケース/24本 コカコーラ 缶 炭酸 ジュース",
+      "name": "12/5〜12/6限定P5% あすつく 送料無料 コカ・コーラ 缶 500ml×1ケース/24本 コカコーラ 缶 炭酸 ジュース",
       "price": 2635,
       "query": "コカ・コーラ 500ml 24本",
       "store": "リカーBOSS",
@@ -93,12 +93,12 @@
     },
     {
       "category": "冷凍食品",
-      "jan_code": "4901001397457",
-      "name": "[冷凍]味の素冷凍食品 ギョーザ 12個×5袋",
-      "price": 2870,
+      "jan_code": "4901001957941",
+      "name": "[冷凍] 味の素 レンジでギョーザ 10個×10袋",
+      "price": 4785,
       "query": "味の素 冷凍餃子",
       "store": "Smile Spoon",
-      "url": "https://store.shopping.yahoo.co.jp/smilespoon/6763052-0005.html"
+      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7112861-0010.html"
     },
     {
       "category": "野菜・果物",
