@@ -13,11 +13,12 @@ from pathlib import Path
 BASE = Path(__file__).parent
 PORT = int(os.environ.get("PORT", "8000"))
 CLIENT_ID = os.environ.get("YAHOO_CLIENT_ID", "")
-CACHE_TTL = 6 * 3600
+CACHE_TTL = 1 * 3600  # remote snapshot refreshes at most hourly
 
 VC_SID = os.environ.get("VC_SID", "3789335")
 VC_PID = os.environ.get("VC_PID", "892759628")
 VC_BASE = "https://ck.jp.ap.valuecommerce.com/servlet/referral"
+GITHUB_PRICES_URL = "https://raw.githubusercontent.com/vcyjdc5v62-rgb/food-price-watch/main/prices.json"
 
 
 def affiliate_url(url):
@@ -64,6 +65,23 @@ def load_snapshot():
         return json.loads((BASE / "prices.json").read_text(encoding="utf-8"))
     except Exception:
         return {"source": "Yahoo!ショッピング 商品検索API", "fetched_at": "", "items": []}
+
+
+def fetch_remote_snapshot():
+    """Fetch the latest prices.json pushed to GitHub (public repo).
+    Returns the parsed dict, or None on any failure (caller falls back
+    to the local snapshot, so a GitHub outage never breaks the site)."""
+    try:
+        req = urllib.request.Request(GITHUB_PRICES_URL, headers={"User-Agent": "food-price-watch/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        log(f"[remote] fetch failed: {type(e).__name__}: {e}")
+        return None
+    if not isinstance(data, dict) or not data.get("items") or not data.get("fetched_at"):
+        log("[remote] fetched data invalid (no items/fetched_at); ignoring")
+        return None
+    return data
 
 
 def fetch_prices():
@@ -128,8 +146,13 @@ def get_prices():
                 log("[prices] fetch failed:\n" + traceback.format_exc())
         else:
             log("[prices] YAHOO_CLIENT_ID is not set; serving snapshot")
-        if not _cache["data"]:
-            _cache["data"] = load_snapshot()
+        remote = fetch_remote_snapshot()
+        if remote:
+            _cache["data"], _cache["at"] = remote, now
+            return remote
+        log("[prices] remote snapshot unavailable; serving local snapshot")
+        _cache["data"] = load_snapshot()
+        _cache["at"] = now
         return _cache["data"]
 
 
