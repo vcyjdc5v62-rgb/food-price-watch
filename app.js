@@ -95,11 +95,18 @@ function renderWatch() {
     : "カードの ☆ を押すとメモに追加されます。";
 }
 
+const VC_BASE = "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789335&pid=892759628&vc_url=";
+
+function affiliateUrl(u) {
+  if (!u || u.startsWith("https://ck.jp.ap.valuecommerce.com/")) return u;
+  return VC_BASE + encodeURIComponent(u);
+}
+
 async function load() {
   try {
-    const res = await fetch("/api/prices");
+    const res = await fetch("prices.json");
     const data = await res.json();
-    state.items = data.items || [];
+    state.items = (data.items || []).map((i) => ({ ...i, url: affiliateUrl(i.url) }));
     document.getElementById("data-meta").textContent =
       `出典：${data.source}／${data.fetched_at} 時点の価格`;
   } catch (e) {
