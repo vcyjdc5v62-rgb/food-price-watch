@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05",
+  "fetched_at": "2026-12-06",
   "items": [
     {
       "category": "米・穀物",
@@ -22,11 +22,11 @@
     {
       "category": "乳製品・卵",
       "jan_code": "",
-      "name": "夢王 10個入り×2パック スーパープレミアム卵 日本一のたまご たまごかけごはん祭り 三連覇殿堂入り 3年連続優勝 ゆめおう 卵 たまご 美味しい 新鮮 赤玉 濃厚",
-      "price": 3880,
+      "name": "国華園 龍のたまご 4パック1組 40個 1パック10個入り 国産 ブランド たまご 卵 玉子 送料無料 冷蔵便 食品",
+      "price": 4980,
       "query": "生卵 10個入り",
-      "store": "想いを繋ぐ百貨店 TSUNAGU",
-      "url": "https://store.shopping.yahoo.co.jp/offer1999/taku1172.html"
+      "store": "花と緑 国華園",
+      "url": "https://store.shopping.yahoo.co.jp/kokkaen/f87258.html"
     },
     {
       "category": "パン",
@@ -103,11 +103,11 @@
     {
       "category": "野菜・果物",
       "jan_code": "",
-      "name": "バナナ 業務用 訳あり 甘熟王 約5kg フィリピン産 スミフル",
-      "price": 2480,
+      "name": "訳あり バナナ エクアドル産 送料無料 1.5kg 3kg 5kg 10kg 15kg 業務用 大容量 濃厚 甘い 規格外 家庭用 お試し 追熟 徳田青果 フードロス削減 訳有 ばなな",
+      "price": 3950,
       "query": "バナナ 訳あり",
-      "store": "バナナのスミフルYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/sumifru/bhlcl5.html"
+      "store": "美味旬果",
+      "url": "https://store.shopping.yahoo.co.jp/bimi-shunka/wakearibanana-0017129.html"
     }
   ],
   "source": "Yahoo!ショッピング 商品検索API"
