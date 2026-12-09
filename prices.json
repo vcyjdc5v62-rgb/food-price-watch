@@ -108,6 +108,114 @@
       "query": "バナナ 訳あり",
       "store": "美味旬果",
       "url": "https://store.shopping.yahoo.co.jp/bimi-shunka/wakearibanana-0017129.html"
+    },
+    {
+      "category": "調味料",
+      "jan_code": "",
+      "name": "キッコーマン　Ｋはぼまい昆布しょうゆ　１Ｌ×6個",
+      "price": 4040,
+      "query": "キッコーマン しょうゆ 1L",
+      "store": "Re-light Yahoo!ショップ",
+      "url": "https://store.shopping.yahoo.co.jp/k-relight/006001-4901515331831cs.html"
+    },
+    {
+      "category": "調味料",
+      "jan_code": "4901760405417",
+      "name": "昭和産業　サラダ油(ペット)　1500g",
+      "price": 645,
+      "query": "サラダ油 1500g",
+      "store": "業務用食品アミカYahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/amicashop/x54481001004.html"
+    },
+    {
+      "category": "調味料",
+      "jan_code": "",
+      "name": "◆パールエース 上白糖 1Kg【20個セット】",
+      "price": 5980,
+      "query": "上白糖 1kg",
+      "store": "サンドラッグe-shop",
+      "url": "https://store.shopping.yahoo.co.jp/sundrugec/4523160475762x20.html"
+    },
+    {
+      "category": "麺類",
+      "jan_code": "4902110264388",
+      "name": "（セール）業務用 マ・マー THE PRO スパゲティ 1.6mm 1kg 1セット（5個）日清製粉ウェルナ パスタ 大容量",
+      "price": 1950,
+      "query": "マ・マー スパゲティ 1kg",
+      "store": "LOHACO by アスクル",
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn18685/"
+    },
+    {
+      "category": "缶詰",
+      "jan_code": "4902560020817",
+      "name": "（セール）はごろもフーズ　シーチキンマイルド　70g×4缶　1セット（3個）　ツナ缶",
+      "price": 2187,
+      "query": "シーチキン ツナ缶",
+      "store": "LOHACO by アスクル",
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p072903/"
+    },
+    {
+      "category": "レトルト",
+      "jan_code": "4902402905319",
+      "name": "ハウス食品　レトルトバーモントカレー　中辛　２００ｇ　１セット（１０食）",
+      "price": 3326,
+      "query": "バーモントカレー",
+      "store": "ぱーそなるたのめーる",
+      "url": "https://store.shopping.yahoo.co.jp/tanomail/9691270.html"
+    },
+    {
+      "category": "日用品",
+      "jan_code": "4987176396730",
+      "name": "アリエール 洗濯洗剤 液体 漂白剤レベル洗浄 エリそで＆くすみ 詰替 メガサイズ 1950g 1セット（1個×4） P＆G",
+      "price": 4510,
+      "query": "アリエール 詰め替え",
+      "store": "LOHACO by アスクル",
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ua41413/"
+    },
+    {
+      "category": "日用品",
+      "jan_code": "4902011713619",
+      "name": "大王製紙　エリエール　ティッシュ360枚（180組）5箱　×12パック　まとめ買い　送料無料",
+      "price": 5774,
+      "query": "エリエール ティッシュ 5箱",
+      "store": "KAMIYASAN",
+      "url": "https://store.shopping.yahoo.co.jp/kamiyasan/1196120150.html"
+    },
+    {
+      "category": "日用品",
+      "jan_code": "4902011729108",
+      "name": "大王製紙 エリエール 消臭＋（プラス）トイレットティシュー ダブル フレッシュクリアの香り 12ロール【6個セット】",
+      "price": 4020,
+      "query": "トイレットペーパー 12ロール ダブル",
+      "store": "サンドラッグe-shop",
+      "url": "https://store.shopping.yahoo.co.jp/sundrugec/4902011729108x6.html"
+    },
+    {
+      "category": "日用品",
+      "jan_code": "",
+      "name": "シャンプー 大容量 詰め替え セット YOLU ナイトリペア シャンプートリートメント メンズ 1100ml 大容量詰替 ヨル シャンプーセット レディース メンズ ツヤツヤ",
+      "price": 6600,
+      "query": "シャンプー 詰め替え",
+      "store": "アンドハビット",
+      "url": "https://store.shopping.yahoo.co.jp/queensshop/yol104.html"
+    },
+    {
+      "category": "日用品",
+      "jan_code": "4903301326557",
+      "name": "【増量品あります！！2枚目画像確認！！】歯磨き粉 ホワイトニング クリニカアドバンテージ +ホワイトニング ハミガキ クリアミント 130g 2セット ライオン",
+      "price": 598,
+      "query": "クリニカ 歯磨き粉",
+      "store": "LOHACO by アスクル",
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax60944/"
+    },
+    {
+      "category": "日用品",
+      "jan_code": "",
+      "name": "ゴミ袋 45L 半透明 袋入り 200枚 0.015mm厚 100枚×2冊 HDPE素材 KPL-450-2pc",
+      "price": 2020,
+      "query": "ゴミ袋 45L",
+      "store": "業務用ポリ袋専門店 ポリライフ ヤフー店",
+      "url": "https://store.shopping.yahoo.co.jp/poly-life/kpl-450-2pc.html"
     }
   ],
   "source": "Yahoo!ショッピング 商品検索API"
