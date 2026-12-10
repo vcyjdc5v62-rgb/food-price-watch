@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09",
+  "fetched_at": "2026-12-10",
   "items": [
     {
       "category": "米・穀物",
@@ -22,11 +22,11 @@
     {
       "category": "乳製品・卵",
       "jan_code": "",
-      "name": "国華園 龍のたまご 4パック1組 40個 1パック10個入り 国産 ブランド たまご 卵 玉子 送料無料 冷蔵便 食品",
-      "price": 4980,
+      "name": "高崎のめぐみ 10個 アスタキサンチン入り赤卵 宮崎県産 都城産 新鮮 たまご 自家配合飼料 生卵 タマゴ 玉子 産地直送 お取り寄せ 恵農場株式会社",
+      "price": 520,
       "query": "生卵 10個入り",
-      "store": "花と緑 国華園",
-      "url": "https://store.shopping.yahoo.co.jp/kokkaen/f87258.html"
+      "store": "タマチャンショップ",
+      "url": "https://store.shopping.yahoo.co.jp/tamachanshop/sizennomiyakogenkiegg-10.html"
     },
     {
       "category": "パン",
@@ -93,12 +93,12 @@
     },
     {
       "category": "冷凍食品",
-      "jan_code": "4901001957941",
-      "name": "[冷凍] 味の素 レンジでギョーザ 10個×10袋",
-      "price": 4785,
+      "jan_code": "4901001397457",
+      "name": "[冷凍]味の素冷凍食品 ギョーザ 12個×5袋",
+      "price": 2870,
       "query": "味の素 冷凍餃子",
       "store": "Smile Spoon",
-      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7112861-0010.html"
+      "url": "https://store.shopping.yahoo.co.jp/smilespoon/6763052-0005.html"
     },
     {
       "category": "野菜・果物",
