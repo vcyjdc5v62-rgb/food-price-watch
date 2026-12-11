@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10",
+  "fetched_at": "2026-12-11",
   "items": [
     {
       "category": "米・穀物",
@@ -103,20 +103,20 @@
     {
       "category": "野菜・果物",
       "jan_code": "",
-      "name": "訳あり バナナ エクアドル産 送料無料 1.5kg 3kg 5kg 10kg 15kg 業務用 大容量 濃厚 甘い 規格外 家庭用 お試し 追熟 徳田青果 フードロス削減 訳有 ばなな",
-      "price": 3950,
+      "name": "バナナ 業務用 訳あり 甘熟王 約5kg フィリピン産 スミフル",
+      "price": 2480,
       "query": "バナナ 訳あり",
-      "store": "美味旬果",
-      "url": "https://store.shopping.yahoo.co.jp/bimi-shunka/wakearibanana-0017129.html"
+      "store": "バナナのスミフルYahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/sumifru/bhlcl5.html"
     },
     {
       "category": "調味料",
-      "jan_code": "",
-      "name": "キッコーマン　Ｋはぼまい昆布しょうゆ　１Ｌ×6個",
-      "price": 4040,
+      "jan_code": "4901515111150",
+      "name": "キッコーマン しょうゆ 1L",
+      "price": 434,
       "query": "キッコーマン しょうゆ 1L",
-      "store": "Re-light Yahoo!ショップ",
-      "url": "https://store.shopping.yahoo.co.jp/k-relight/006001-4901515331831cs.html"
+      "store": "JetPrice",
+      "url": "https://store.shopping.yahoo.co.jp/jetprice/b16184.html"
     },
     {
       "category": "調味料",
@@ -129,12 +129,12 @@
     },
     {
       "category": "調味料",
-      "jan_code": "",
-      "name": "◆パールエース 上白糖 1Kg【20個セット】",
-      "price": 5980,
+      "jan_code": "4523160475762",
+      "name": "パールエース　上白糖　1kg",
+      "price": 285,
       "query": "上白糖 1kg",
-      "store": "サンドラッグe-shop",
-      "url": "https://store.shopping.yahoo.co.jp/sundrugec/4523160475762x20.html"
+      "store": "業務用食品アミカYahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/amicashop/x51174135008.html"
     },
     {
       "category": "麺類",
@@ -147,12 +147,12 @@
     },
     {
       "category": "缶詰",
-      "jan_code": "4902560020817",
-      "name": "（セール）はごろもフーズ　シーチキンマイルド　70g×4缶　1セット（3個）　ツナ缶",
-      "price": 2187,
+      "jan_code": "4902560002004",
+      "name": "（セール）ツナ缶 まぐろと天然水だけのシーチキン 純 食品添加物＆オイル不使用 3缶パック 1セット（7個） はごろもフーズ",
+      "price": 4522,
       "query": "シーチキン ツナ缶",
       "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p072903/"
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax16896/"
     },
     {
       "category": "レトルト",
@@ -165,12 +165,12 @@
     },
     {
       "category": "日用品",
-      "jan_code": "4987176396730",
-      "name": "アリエール 洗濯洗剤 液体 漂白剤レベル洗浄 エリそで＆くすみ 詰替 メガサイズ 1950g 1セット（1個×4） P＆G",
+      "jan_code": "4987176396501",
+      "name": "アリエール 洗濯洗剤 液体 部屋干し＆スポーツ 漂白剤レベル消臭 詰め替え メガサイズ  1セット（1個×4） P＆G",
       "price": 4510,
       "query": "アリエール 詰め替え",
       "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ua41413/"
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ua41414/"
     },
     {
       "category": "日用品",
