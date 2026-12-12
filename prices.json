@@ -1,222 +1,30 @@
 {
-  "fetched_at": "2026-12-11",
+  "fetched_at": "2026-12-12",
   "items": [
-    {
-      "category": "米・穀物",
-      "jan_code": "",
-      "name": "新潟産コシヒカリ 白米5kg （5kg×1袋） 令和８年産 厳選米 「香り」「ツヤ」「甘味」「粘り」高水準 プロ仕様 自慢のコシヒカリ",
-      "price": 2900,
-      "query": "コシヒカリ 5kg",
-      "store": "滝沢米穀店",
-      "url": "https://store.shopping.yahoo.co.jp/takizawakomeya/2019090024.html"
-    },
-    {
-      "category": "乳製品・卵",
-      "jan_code": "4902705126558",
-      "name": "明治おいしい牛乳 900ml×6本 （クール便）明治 おいしい牛乳 牛乳 ミルク キャップ付き",
-      "price": 2916,
-      "query": "明治おいしい牛乳 900ml",
-      "store": "プラスイン",
-      "url": "https://store.shopping.yahoo.co.jp/plusin/2000088.html"
-    },
-    {
-      "category": "乳製品・卵",
-      "jan_code": "",
-      "name": "高崎のめぐみ 10個 アスタキサンチン入り赤卵 宮崎県産 都城産 新鮮 たまご 自家配合飼料 生卵 タマゴ 玉子 産地直送 お取り寄せ 恵農場株式会社",
-      "price": 520,
-      "query": "生卵 10個入り",
-      "store": "タマチャンショップ",
-      "url": "https://store.shopping.yahoo.co.jp/tamachanshop/sizennomiyakogenkiegg-10.html"
-    },
-    {
-      "category": "パン",
-      "jan_code": "",
-      "name": "ヤマザキ ふんわり食パン 6枚切り×3個 山崎製パン",
-      "price": 2055,
-      "query": "食パン 6枚",
-      "store": "ビッグマロン",
-      "url": "https://store.shopping.yahoo.co.jp/bigmaron-store/s-b00cu5ibww-20251210.html"
-    },
-    {
-      "category": "インスタント麺",
-      "jan_code": "49698626",
-      "name": "日清食品 カップヌードル カップ麺 カップラーメン 1セット（20食）",
-      "price": 4267,
-      "query": "カップヌードル 日清",
-      "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j665134/"
-    },
-    {
-      "category": "お菓子",
-      "jan_code": "4901330504946",
-      "name": "カルビー ポテトチップス BIGBAG(ビッグバッグ) 157g 3種各4袋セット(計12袋) うすしお・のりしお・コンソメパンチ お菓子 スナック菓子",
-      "price": 3980,
-      "query": "ポテトチップス うすしお カルビー",
-      "store": "イーコンビニ",
-      "url": "https://store.shopping.yahoo.co.jp/e-convini/0420061001868-ha001.html"
-    },
-    {
-      "category": "飲料",
-      "jan_code": "4902102072625",
-      "name": "訳あり コカ・コーラ 500ml×24本入 Coca-Cola 炭酸飲料 1ケース ペットボトル ジュース【北海道/沖縄/離島発送不可】[軽]",
-      "price": 2299,
-      "query": "コカ・コーラ 500ml 24本",
-      "store": "子供服専門ビファイブ BeFive",
-      "url": "https://store.shopping.yahoo.co.jp/befive/4902102072625.html"
-    },
-    {
-      "category": "飲料",
-      "jan_code": "4901777332652",
-      "name": "サントリー　緑茶　伊右衛門　２Ｌ　ペットボトル　１セット（１８本：９本×２ケース）",
-      "price": 3678,
-      "query": "伊右衛門 2L",
-      "store": "ぱーそなるたのめーる",
-      "url": "https://store.shopping.yahoo.co.jp/tanomail/7688478.html"
-    },
-    {
-      "category": "乳製品・卵",
-      "jan_code": "4902705098824",
-      "name": "明治ブルガリアヨーグルトLB81プレーンHOME MADE STORY 400g×6個 【本州送料無料】 乳酸菌 要冷蔵 クール便 朝食 デザート 料理 まとめ買い 箱買い meiji",
-      "price": 2907,
-      "query": "明治ブルガリアヨーグルト",
-      "store": "明治ミルクおとどけnet R1 ザバス",
-      "url": "https://store.shopping.yahoo.co.jp/meijimilk/2856-000503.html"
-    },
-    {
-      "category": "大豆・納豆",
-      "jan_code": "4901160010143",
-      "name": "[冷蔵] タカノフーズ おかめ納豆 極小粒ミニ3 たれ・からし付 50g×3P×20個",
-      "price": 3650,
-      "query": "おかめ納豆",
-      "store": "ベイシア ヤフーショップ",
-      "url": "https://store.shopping.yahoo.co.jp/beisia/4901160010143-20.html"
-    },
-    {
-      "category": "冷凍食品",
-      "jan_code": "4901001397457",
-      "name": "[冷凍]味の素冷凍食品 ギョーザ 12個×5袋",
-      "price": 2870,
-      "query": "味の素 冷凍餃子",
-      "store": "Smile Spoon",
-      "url": "https://store.shopping.yahoo.co.jp/smilespoon/6763052-0005.html"
-    },
-    {
-      "category": "野菜・果物",
-      "jan_code": "",
-      "name": "バナナ 業務用 訳あり 甘熟王 約5kg フィリピン産 スミフル",
-      "price": 2480,
-      "query": "バナナ 訳あり",
-      "store": "バナナのスミフルYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/sumifru/bhlcl5.html"
-    },
-    {
-      "category": "調味料",
-      "jan_code": "4901515111150",
-      "name": "キッコーマン しょうゆ 1L",
-      "price": 434,
-      "query": "キッコーマン しょうゆ 1L",
-      "store": "JetPrice",
-      "url": "https://store.shopping.yahoo.co.jp/jetprice/b16184.html"
-    },
-    {
-      "category": "調味料",
-      "jan_code": "4901760405417",
-      "name": "昭和産業　サラダ油(ペット)　1500g",
-      "price": 645,
-      "query": "サラダ油 1500g",
-      "store": "業務用食品アミカYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/amicashop/x54481001004.html"
-    },
-    {
-      "category": "調味料",
-      "jan_code": "4523160475762",
-      "name": "パールエース　上白糖　1kg",
-      "price": 285,
-      "query": "上白糖 1kg",
-      "store": "業務用食品アミカYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/amicashop/x51174135008.html"
-    },
-    {
-      "category": "麺類",
-      "jan_code": "4902110264388",
-      "name": "（セール）業務用 マ・マー THE PRO スパゲティ 1.6mm 1kg 1セット（5個）日清製粉ウェルナ パスタ 大容量",
-      "price": 1950,
-      "query": "マ・マー スパゲティ 1kg",
-      "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn18685/"
-    },
-    {
-      "category": "缶詰",
-      "jan_code": "4902560002004",
-      "name": "（セール）ツナ缶 まぐろと天然水だけのシーチキン 純 食品添加物＆オイル不使用 3缶パック 1セット（7個） はごろもフーズ",
-      "price": 4522,
-      "query": "シーチキン ツナ缶",
-      "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax16896/"
-    },
-    {
-      "category": "レトルト",
-      "jan_code": "4902402905319",
-      "name": "ハウス食品　レトルトバーモントカレー　中辛　２００ｇ　１セット（１０食）",
-      "price": 3326,
-      "query": "バーモントカレー",
-      "store": "ぱーそなるたのめーる",
-      "url": "https://store.shopping.yahoo.co.jp/tanomail/9691270.html"
-    },
-    {
-      "category": "日用品",
-      "jan_code": "4987176396501",
-      "name": "アリエール 洗濯洗剤 液体 部屋干し＆スポーツ 漂白剤レベル消臭 詰め替え メガサイズ  1セット（1個×4） P＆G",
-      "price": 4510,
-      "query": "アリエール 詰め替え",
-      "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ua41414/"
-    },
-    {
-      "category": "日用品",
-      "jan_code": "4902011713619",
-      "name": "大王製紙　エリエール　ティッシュ360枚（180組）5箱　×12パック　まとめ買い　送料無料",
-      "price": 5774,
-      "query": "エリエール ティッシュ 5箱",
-      "store": "KAMIYASAN",
-      "url": "https://store.shopping.yahoo.co.jp/kamiyasan/1196120150.html"
-    },
-    {
-      "category": "日用品",
-      "jan_code": "4902011729108",
-      "name": "大王製紙 エリエール 消臭＋（プラス）トイレットティシュー ダブル フレッシュクリアの香り 12ロール【6個セット】",
-      "price": 4020,
-      "query": "トイレットペーパー 12ロール ダブル",
-      "store": "サンドラッグe-shop",
-      "url": "https://store.shopping.yahoo.co.jp/sundrugec/4902011729108x6.html"
-    },
-    {
-      "category": "日用品",
-      "jan_code": "",
-      "name": "シャンプー 大容量 詰め替え セット YOLU ナイトリペア シャンプートリートメント メンズ 1100ml 大容量詰替 ヨル シャンプーセット レディース メンズ ツヤツヤ",
-      "price": 6600,
-      "query": "シャンプー 詰め替え",
-      "store": "アンドハビット",
-      "url": "https://store.shopping.yahoo.co.jp/queensshop/yol104.html"
-    },
-    {
-      "category": "日用品",
-      "jan_code": "4903301326557",
-      "name": "【増量品あります！！2枚目画像確認！！】歯磨き粉 ホワイトニング クリニカアドバンテージ +ホワイトニング ハミガキ クリアミント 130g 2セット ライオン",
-      "price": 598,
-      "query": "クリニカ 歯磨き粉",
-      "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax60944/"
-    },
-    {
-      "category": "日用品",
-      "jan_code": "",
-      "name": "ゴミ袋 45L 半透明 袋入り 200枚 0.015mm厚 100枚×2冊 HDPE素材 KPL-450-2pc",
-      "price": 2020,
-      "query": "ゴミ袋 45L",
-      "store": "業務用ポリ袋専門店 ポリライフ ヤフー店",
-      "url": "https://store.shopping.yahoo.co.jp/poly-life/kpl-450-2pc.html"
-    }
+    {"category": "米・穀物", "jan_code": "", "name": "新潟産コシヒカリ 白米5kg （5kg×1袋） 令和８年産 厳選米 「香り」「ツヤ」「甘味」「粘り」高水準 プロ仕様 自慢のコシヒカリ", "price": 2900, "query": "コシヒカリ 5kg", "store": "滝沢米穀店", "url": "https://store.shopping.yahoo.co.jp/takizawakomeya/2019090024.html"},
+    {"category": "乳製品・卵", "jan_code": "4902705126558", "name": "明治おいしい牛乳 （クール便） 900ml×3本 クール便 明治 おいしい牛乳 牛乳 ミルク キャップ付き", "price": 1944, "query": "明治おいしい牛乳 900ml", "store": "プラスイン", "url": "https://store.shopping.yahoo.co.jp/plusin/2000088-1.html"},
+    {"category": "乳製品・卵", "jan_code": "", "name": "高崎のめぐみ 10個 アスタキサンチン入り赤卵 宮崎県産 都城産 新鮮 たまご 自家配合飼料 生卵 タマゴ 玉子 産地直送 お取り寄せ 恵農場株式会社", "price": 520, "query": "生卵 10個入り", "store": "タマチャンショップ", "url": "https://store.shopping.yahoo.co.jp/tamachanshop/sizennomiyakogenkiegg-10.html"},
+    {"category": "パン", "jan_code": "", "name": "ヤマザキ ふんわり食パン 6枚切り×3個 山崎製パン", "price": 2055, "query": "食パン 6枚", "store": "ビッグマロン", "url": "https://store.shopping.yahoo.co.jp/bigmaron-store/s-b00cu5ibww-20251210.html"},
+    {"category": "インスタント麺", "jan_code": "49698626", "name": "日清 カップヌードル", "price": 188, "query": "カップヌードル 日清", "store": "みっつのこだわり", "url": "https://store.shopping.yahoo.co.jp/mittunokodawari/n-cup-78g.html"},
+    {"category": "お菓子", "jan_code": "4901330504946", "name": "ポテトチップスBIGBAG　うすしお味　157ｇ入　1袋　【バラ売り】　カルビー(株)　【24袋まで１個口送料でお届けが可能です】", "price": 310, "query": "ポテトチップス うすしお カルビー", "store": "善野菓子店 Yahoo!ショップ", "url": "https://store.shopping.yahoo.co.jp/zennokasiten/4901330504946-1.html"},
+    {"category": "飲料", "jan_code": "4902102072625", "name": "訳あり コカ・コーラ 500ml×24本入 Coca-Cola 炭酸飲料 1ケース ペットボトル ジュース【北海道/沖縄/離島発送不可】[軽]", "price": 2299, "query": "コカ・コーラ 500ml 24本", "store": "子供服専門ビファイブ BeFive", "url": "https://store.shopping.yahoo.co.jp/befive/4902102072625.html"},
+    {"category": "飲料", "jan_code": "4901777332652", "name": "サントリー　緑茶　伊右衛門　２Ｌ　ペットボトル　１ケース（９本）", "price": 1879, "query": "伊右衛門 2L", "store": "ぱーそなるたのめーる", "url": "https://store.shopping.yahoo.co.jp/tanomail/3624476.html"},
+    {"category": "乳製品・卵", "jan_code": "4902705098824", "name": "明治ブルガリアヨーグルトLB81プレーンHOME MADE STORY 400g×3個 【本州送料無料】 乳酸菌 要冷蔵 クール便 朝食 デザート 料理 まとめ買い 箱買い meiji", "price": 1710, "query": "明治ブルガリアヨーグルト", "store": "明治ミルクおとどけnet R1 ザバス", "url": "https://store.shopping.yahoo.co.jp/meijimilk/2856-100028.html"},
+    {"category": "大豆・納豆", "jan_code": "4901160010143", "name": "[冷蔵] タカノフーズ おかめ納豆 極小粒ミニ3 たれ・からし付 50g×3P×3個", "price": 578, "query": "おかめ納豆", "store": "Smile Spoon", "url": "https://store.shopping.yahoo.co.jp/smilespoon/7071987-0003.html"},
+    {"category": "冷凍食品", "jan_code": "4901001397457", "name": "味の素 ギョーザ 23gｘ12個 276g 　冷凍食品　詰合せ10kgまで同発送　", "price": 388, "query": "味の素 冷凍餃子", "store": "食品&酒プロマートワールド", "url": "https://store.shopping.yahoo.co.jp/promart-no1/reito-sozai12.html"},
+    {"category": "野菜・果物", "jan_code": "", "name": "バナナ 業務用 訳あり 甘熟王 約5kg フィリピン産 スミフル", "price": 2480, "query": "バナナ 訳あり", "store": "バナナのスミフルYahoo!店", "url": "https://store.shopping.yahoo.co.jp/sumifru/bhlcl5.html"},
+    {"category": "調味料", "jan_code": "4901515111150", "name": "キッコーマン しょうゆ 1L", "price": 434, "query": "キッコーマン しょうゆ 1L", "store": "JetPrice", "url": "https://store.shopping.yahoo.co.jp/jetprice/b16184.html"},
+    {"category": "調味料", "jan_code": "4901760405417", "name": "昭和産業　サラダ油(ペット)　1500g", "price": 645, "query": "サラダ油 1500g", "store": "業務用食品アミカYahoo!店", "url": "https://store.shopping.yahoo.co.jp/amicashop/x54481001004.html"},
+    {"category": "調味料", "jan_code": "4523160475762", "name": "パールエース　上白糖　1kg", "price": 285, "query": "上白糖 1kg", "store": "業務用食品アミカYahoo!店", "url": "https://store.shopping.yahoo.co.jp/amicashop/x51174135008.html"},
+    {"category": "麺類", "jan_code": "4902110264388", "name": "（セール）パスタ 1kg パスタ 業務用 大容量 マ・マー THE PRO スパゲティ 1.6mm 1個 日清製粉ウェルナ", "price": 398, "query": "マ・マー スパゲティ 1kg", "store": "LOHACO by アスクル", "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn18230/"},
+    {"category": "缶詰", "jan_code": "4902560002004", "name": "ツナ缶 まぐろと天然水だけのシーチキン 純 食品添加物＆オイル不使用 3缶パック 1個 はごろもフーズ", "price": 811, "query": "シーチキン ツナ缶", "store": "LOHACO by アスクル", "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax16687/"},
+    {"category": "レトルト", "jan_code": "4902402905319", "name": "ハウス食品 レトルトバーモントカレー 中辛 200g (コンパクト便可)", "price": 321, "query": "バーモントカレー", "store": "ホームセンターグッデイ", "url": "https://store.shopping.yahoo.co.jp/hcgooday/9837546.html"},
+    {"category": "日用品", "jan_code": "4987176396730", "name": "「P&amp;Gジャパン」アリエールジェル　つめかえメガサイズ　1950g", "price": 979, "query": "アリエール 詰め替え", "store": "くすりのエビス", "url": "https://store.shopping.yahoo.co.jp/fines-f/4987176396730.html"},
+    {"category": "日用品", "jan_code": "4902011713619", "name": "大王製紙 エリエール ティシュー 180組 5箱パック ボックスティッシュ 日本製 まとめ買い", "price": 510, "query": "エリエール ティッシュ 5箱", "store": "B-サプライズ", "url": "https://store.shopping.yahoo.co.jp/b-surprisep/4902011713619.html"},
+    {"category": "日用品", "jan_code": "4902011729108", "name": "エリエール 消臭+ トイレットティシュー しっかり香るフレッシュクリアの香り ダブル 12R ダブル 1個 (1個)", "price": 756, "query": "トイレットペーパー 12ロール ダブル", "store": "みんなのお薬バリュープライス(みんなのお薬)", "url": "https://store.shopping.yahoo.co.jp/minoku-value/1758950850-1-e.html"},
+    {"category": "日用品", "jan_code": "", "name": "シャンプー 大容量 詰め替え セット YOLU ナイトリペア シャンプートリートメント メンズ 1100ml 大容量詰替 ヨル シャンプーセット レディース メンズ ツヤツヤ", "price": 6600, "query": "シャンプー 詰め替え", "store": "アンドハビット", "url": "https://store.shopping.yahoo.co.jp/queensshop/yol104.html"},
+    {"category": "日用品", "jan_code": "4903301326557", "name": "【増量品あります！！2枚目画像確認！！】歯磨き粉 ホワイトニング クリニカアドバンテージ +ホワイトニング ハミガキ クリアミント 130g 2セット ライオン", "price": 598, "query": "クリニカ 歯磨き粉", "store": "LOHACO by アスクル", "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax60944/"},
+    {"category": "日用品", "jan_code": "", "name": "ゴミ袋 45L 半透明 袋入り 200枚 0.015mm厚 100枚×2冊 HDPE素材 KPL-450-2pc", "price": 2020, "query": "ゴミ袋 45L", "store": "業務用ポリ袋専門店 ポリライフ ヤフー店", "url": "https://store.shopping.yahoo.co.jp/poly-life/kpl-450-2pc.html"}
   ],
   "source": "Yahoo!ショッピング 商品検索API"
 }
