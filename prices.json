@@ -8,7 +8,8 @@
       "price": 2900,
       "query": "コシヒカリ 5kg",
       "store": "滝沢米穀店",
-      "url": "https://store.shopping.yahoo.co.jp/takizawakomeya/2019090024.html"
+      "url": "https://store.shopping.yahoo.co.jp/takizawakomeya/2019090024.html",
+      "prev_price": 2900
     },
     {
       "category": "乳製品・卵",
@@ -17,7 +18,8 @@
       "price": 1944,
       "query": "明治おいしい牛乳 900ml",
       "store": "プラスイン",
-      "url": "https://store.shopping.yahoo.co.jp/plusin/2000088-1.html"
+      "url": "https://store.shopping.yahoo.co.jp/plusin/2000088-1.html",
+      "prev_price": 1944
     },
     {
       "category": "乳製品・卵",
@@ -26,7 +28,8 @@
       "price": 520,
       "query": "生卵 10個入り",
       "store": "タマチャンショップ",
-      "url": "https://store.shopping.yahoo.co.jp/tamachanshop/sizennomiyakogenkiegg-10.html"
+      "url": "https://store.shopping.yahoo.co.jp/tamachanshop/sizennomiyakogenkiegg-10.html",
+      "prev_price": 520
     },
     {
       "category": "パン",
@@ -35,7 +38,8 @@
       "price": 2055,
       "query": "食パン 6枚",
       "store": "ビッグマロン",
-      "url": "https://store.shopping.yahoo.co.jp/bigmaron-store/s-b00cu5ibww-20251210.html"
+      "url": "https://store.shopping.yahoo.co.jp/bigmaron-store/s-b00cu5ibww-20251210.html",
+      "prev_price": 2055
     },
     {
       "category": "インスタント麺",
@@ -44,7 +48,8 @@
       "price": 188,
       "query": "カップヌードル 日清",
       "store": "みっつのこだわり",
-      "url": "https://store.shopping.yahoo.co.jp/mittunokodawari/n-cup-78g.html"
+      "url": "https://store.shopping.yahoo.co.jp/mittunokodawari/n-cup-78g.html",
+      "prev_price": 188
     },
     {
       "category": "お菓子",
@@ -53,7 +58,8 @@
       "price": 310,
       "query": "ポテトチップス うすしお カルビー",
       "store": "善野菓子店 Yahoo!ショップ",
-      "url": "https://store.shopping.yahoo.co.jp/zennokasiten/4901330504946-1.html"
+      "url": "https://store.shopping.yahoo.co.jp/zennokasiten/4901330504946-1.html",
+      "prev_price": 310
     },
     {
       "category": "飲料",
@@ -62,7 +68,8 @@
       "price": 2299,
       "query": "コカ・コーラ 500ml 24本",
       "store": "子供服専門ビファイブ BeFive",
-      "url": "https://store.shopping.yahoo.co.jp/befive/4902102072625.html"
+      "url": "https://store.shopping.yahoo.co.jp/befive/4902102072625.html",
+      "prev_price": 2299
     },
     {
       "category": "飲料",
@@ -71,7 +78,8 @@
       "price": 1879,
       "query": "伊右衛門 2L",
       "store": "ぱーそなるたのめーる",
-      "url": "https://store.shopping.yahoo.co.jp/tanomail/3624476.html"
+      "url": "https://store.shopping.yahoo.co.jp/tanomail/3624476.html",
+      "prev_price": 1879
     },
     {
       "category": "乳製品・卵",
@@ -80,7 +88,8 @@
       "price": 1710,
       "query": "明治ブルガリアヨーグルト",
       "store": "明治ミルクおとどけnet R1 ザバス",
-      "url": "https://store.shopping.yahoo.co.jp/meijimilk/2856-100028.html"
+      "url": "https://store.shopping.yahoo.co.jp/meijimilk/2856-100028.html",
+      "prev_price": 1710
     },
     {
       "category": "大豆・納豆",
@@ -89,7 +98,8 @@
       "price": 578,
       "query": "おかめ納豆",
       "store": "Smile Spoon",
-      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7071987-0003.html"
+      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7071987-0003.html",
+      "prev_price": 578
     },
     {
       "category": "冷凍食品",
@@ -98,7 +108,8 @@
       "price": 388,
       "query": "味の素 冷凍餃子",
       "store": "食品&酒プロマートワールド",
-      "url": "https://store.shopping.yahoo.co.jp/promart-no1/reito-sozai12.html"
+      "url": "https://store.shopping.yahoo.co.jp/promart-no1/reito-sozai12.html",
+      "prev_price": 388
     },
     {
       "category": "野菜・果物",
@@ -107,7 +118,8 @@
       "price": 2480,
       "query": "バナナ 訳あり",
       "store": "バナナのスミフルYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/sumifru/bhlcl5.html"
+      "url": "https://store.shopping.yahoo.co.jp/sumifru/bhlcl5.html",
+      "prev_price": 2480
     },
     {
       "category": "調味料",
@@ -116,7 +128,8 @@
       "price": 381,
       "query": "キッコーマン しょうゆ 1L",
       "store": "トクなるストア",
-      "url": "https://store.shopping.yahoo.co.jp/toku00301/dj2nn2ut42t7vedc76p3xemhba.html"
+      "url": "https://store.shopping.yahoo.co.jp/toku00301/dj2nn2ut42t7vedc76p3xemhba.html",
+      "prev_price": 434
     },
     {
       "category": "調味料",
@@ -125,7 +138,8 @@
       "price": 645,
       "query": "サラダ油 1500g",
       "store": "業務用食品アミカYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/amicashop/x54481001004.html"
+      "url": "https://store.shopping.yahoo.co.jp/amicashop/x54481001004.html",
+      "prev_price": 645
     },
     {
       "category": "調味料",
@@ -134,7 +148,8 @@
       "price": 285,
       "query": "上白糖 1kg",
       "store": "業務用食品アミカYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/amicashop/x51174135008.html"
+      "url": "https://store.shopping.yahoo.co.jp/amicashop/x51174135008.html",
+      "prev_price": 285
     },
     {
       "category": "麺類",
@@ -143,7 +158,8 @@
       "price": 398,
       "query": "マ・マー スパゲティ 1kg",
       "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn18230/"
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn18230/",
+      "prev_price": 398
     },
     {
       "category": "缶詰",
@@ -152,7 +168,8 @@
       "price": 811,
       "query": "シーチキン ツナ缶",
       "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax16687/"
+      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax16687/",
+      "prev_price": 811
     },
     {
       "category": "レトルト",
@@ -161,7 +178,8 @@
       "price": 321,
       "query": "バーモントカレー",
       "store": "ホームセンターグッデイ",
-      "url": "https://store.shopping.yahoo.co.jp/hcgooday/9837546.html"
+      "url": "https://store.shopping.yahoo.co.jp/hcgooday/9837546.html",
+      "prev_price": 321
     },
     {
       "category": "日用品",
@@ -170,7 +188,8 @@
       "price": 979,
       "query": "アリエール 詰め替え",
       "store": "くすりのエビス",
-      "url": "https://store.shopping.yahoo.co.jp/fines-f/4987176396730.html"
+      "url": "https://store.shopping.yahoo.co.jp/fines-f/4987176396730.html",
+      "prev_price": 979
     },
     {
       "category": "日用品",
@@ -179,7 +198,8 @@
       "price": 510,
       "query": "エリエール ティッシュ 5箱",
       "store": "B-サプライズ",
-      "url": "https://store.shopping.yahoo.co.jp/b-surprisep/4902011713619.html"
+      "url": "https://store.shopping.yahoo.co.jp/b-surprisep/4902011713619.html",
+      "prev_price": 510
     },
     {
       "category": "日用品",
@@ -188,7 +208,8 @@
       "price": 756,
       "query": "トイレットペーパー 12ロール ダブル",
       "store": "みんなのお薬バリュープライス(みんなのお薬)",
-      "url": "https://store.shopping.yahoo.co.jp/minoku-value/1758950850-1-e.html"
+      "url": "https://store.shopping.yahoo.co.jp/minoku-value/1758950850-1-e.html",
+      "prev_price": 756
     },
     {
       "category": "日用品",
@@ -215,7 +236,8 @@
       "price": 2020,
       "query": "ゴミ袋 45L",
       "store": "業務用ポリ袋専門店 ポリライフ ヤフー店",
-      "url": "https://store.shopping.yahoo.co.jp/poly-life/kpl-450-2pc.html"
+      "url": "https://store.shopping.yahoo.co.jp/poly-life/kpl-450-2pc.html",
+      "prev_price": 2020
     }
   ],
   "source": "Yahoo!ショッピング 商品検索API"

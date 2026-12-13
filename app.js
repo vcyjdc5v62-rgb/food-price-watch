@@ -15,6 +15,18 @@ function yen(n) {
   return "¥" + Number(n).toLocaleString("ja-JP");
 }
 
+// prev_price は、同一出品か、同一JANで入数表記も一致する場合だけ
+// 日次更新側で付与される（代表商品の入れ替わりによる見かけの変動を出さないため）。
+function diffBadge(i) {
+  const prev = Number(i.prev_price);
+  if (!prev || prev === Number(i.price)) return "";
+  const diff = Number(i.price) - prev;
+  const pct = Math.round((diff / prev) * 100);
+  const cls = diff < 0 ? "diff down" : "diff up";
+  const arrow = diff < 0 ? "▼" : "▲";
+  return `<p class="${cls}">前日比 ${arrow}${yen(Math.abs(diff))}（${diff < 0 ? "" : "+"}${pct}%）</p>`;
+}
+
 function saveWatch() {
   try {
     localStorage.setItem("fpw-watch", JSON.stringify([...state.watch]));
@@ -66,6 +78,7 @@ function render() {
       </div>
       <h3>${i.name}</h3>
       <p class="price">${yen(i.price)}</p>
+      ${diffBadge(i)}
       <p class="store">${i.store}</p>
       <a class="buy" href="${i.url}" target="_blank" rel="noopener sponsored">商品を見る</a>`;
     card.querySelector(".star").addEventListener("click", () => {

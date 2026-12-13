@@ -46,6 +46,9 @@ main { max-width: 1080px; margin: 0 auto; padding: 20px 16px 40px; }
 .star { border: none; background: none; font-size: 20px; cursor: pointer; color: #f2a007; }
 .card h3 { margin: 0; font-size: 15px; line-height: 1.5; flex: 1; }
 .price { margin: 0; font-size: 22px; font-weight: 700; color: #c62828; }
+.diff { margin: 0; font-size: 13px; font-weight: 700; }
+.diff.down { color: #1565c0; }
+.diff.up { color: #c62828; }
 .store { margin: 0; font-size: 13px; color: #607058; }
 .buy {
   margin-top: 6px; text-align: center; background: #2e7d32; color: #fff;
