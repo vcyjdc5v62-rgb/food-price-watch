@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13",
+  "fetched_at": "2026-12-14",
   "items": [
     {
       "category": "米・穀物",
@@ -107,8 +107,8 @@
       "name": "味の素 ギョーザ 23gｘ12個 276g 　冷凍食品　詰合せ10kgまで同発送　",
       "price": 388,
       "query": "味の素 冷凍餃子",
-      "store": "食品&酒プロマートワールド",
-      "url": "https://store.shopping.yahoo.co.jp/promart-no1/reito-sozai12.html",
+      "store": "お酒の元気屋",
+      "url": "https://store.shopping.yahoo.co.jp/sakenogenkiya/reito-sozai12.html",
       "prev_price": 388
     },
     {
@@ -124,12 +124,12 @@
     {
       "category": "調味料",
       "jan_code": "4901515111150",
-      "name": "キッコーマン食品 こいくちしょうゆ 1L",
-      "price": 381,
+      "name": "キッコーマン しょうゆ 1L",
+      "price": 434,
       "query": "キッコーマン しょうゆ 1L",
-      "store": "トクなるストア",
-      "url": "https://store.shopping.yahoo.co.jp/toku00301/dj2nn2ut42t7vedc76p3xemhba.html",
-      "prev_price": 434
+      "store": "JetPrice",
+      "url": "https://store.shopping.yahoo.co.jp/jetprice/b16184.html",
+      "prev_price": 381
     },
     {
       "category": "調味料",
@@ -163,13 +163,12 @@
     },
     {
       "category": "缶詰",
-      "jan_code": "4902560002004",
-      "name": "ツナ缶 まぐろと天然水だけのシーチキン 純 食品添加物＆オイル不使用 3缶パック 1個 はごろもフーズ",
-      "price": 811,
+      "jan_code": "4902560020831",
+      "name": "(はごろもフーズ)シーチキンマイルド 4缶パック",
+      "price": 700,
       "query": "シーチキン ツナ缶",
-      "store": "LOHACO by アスクル",
-      "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax16687/",
-      "prev_price": 811
+      "store": "ザグザグ通販プレミアム ヤフー店",
+      "url": "https://store.shopping.yahoo.co.jp/zagzag/4902560020831.html"
     },
     {
       "category": "レトルト",
@@ -218,7 +217,8 @@
       "price": 425,
       "query": "シャンプー 詰め替え",
       "store": "コジマYahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/y-kojima/4987176100283.html"
+      "url": "https://store.shopping.yahoo.co.jp/y-kojima/4987176100283.html",
+      "prev_price": 425
     },
     {
       "category": "日用品",
@@ -227,17 +227,17 @@
       "price": 249,
       "query": "クリニカ 歯磨き粉",
       "store": "くすりのエビス",
-      "url": "https://store.shopping.yahoo.co.jp/fines-f/4903301326557.html"
+      "url": "https://store.shopping.yahoo.co.jp/fines-f/4903301326557.html",
+      "prev_price": 249
     },
     {
       "category": "日用品",
-      "jan_code": "",
-      "name": "ゴミ袋 45L 半透明 袋入り 200枚 0.015mm厚 100枚×2冊 HDPE素材 KPL-450-2pc",
-      "price": 2020,
+      "jan_code": "4972759511235",
+      "name": "ポリバッグビジネス 45L 10枚 P-61 ニュウハク 1Ｐ",
+      "price": 158,
       "query": "ゴミ袋 45L",
-      "store": "業務用ポリ袋専門店 ポリライフ ヤフー店",
-      "url": "https://store.shopping.yahoo.co.jp/poly-life/kpl-450-2pc.html",
-      "prev_price": 2020
+      "store": "PROステンレス工房",
+      "url": "https://store.shopping.yahoo.co.jp/sutenresukobo/222-0408005-001.html"
     }
   ],
   "source": "Yahoo!ショッピング 商品検索API"
