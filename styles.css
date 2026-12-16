@@ -64,3 +64,7 @@ footer {
   font-size: 13px; color: #607058; text-align: center;
 }
 footer p { margin: 4px 0; }
+.shipping { margin: 0; font-size: 12px; font-weight: 700; }
+.shipping.free { color: #2e7d32; }
+.shipping.conditional { color: #ef6c00; }
+.shipping.unknown { color: #78909c; }

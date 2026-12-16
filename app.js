@@ -27,6 +27,15 @@ function diffBadge(i) {
   return `<p class="${cls}">前日比 ${arrow}${yen(Math.abs(diff))}（${diff < 0 ? "" : "+"}${pct}%）</p>`;
 }
 
+// shipping は日次更新側で Yahoo! API の送料区分（送料無料／条件付き送料無料／設定なし）を付与する。
+// 「設定なし」は送料無料が明示されていない出品なので、無料とは表示しない。
+function shippingBadge(i) {
+  if (i.shipping === "送料無料") return `<p class="shipping free">送料無料</p>`;
+  if (i.shipping === "条件付き送料無料") return `<p class="shipping conditional">条件付き送料無料</p>`;
+  if (i.shipping) return `<p class="shipping unknown">送料要確認</p>`;
+  return "";
+}
+
 function saveWatch() {
   try {
     localStorage.setItem("fpw-watch", JSON.stringify([...state.watch]));
@@ -79,6 +88,7 @@ function render() {
       <h3>${i.name}</h3>
       <p class="price">${yen(i.price)}</p>
       ${diffBadge(i)}
+      ${shippingBadge(i)}
       <p class="store">${i.store}</p>
       <a class="buy" href="${i.url}" target="_blank" rel="noopener sponsored">商品を見る</a>`;
     card.querySelector(".star").addEventListener("click", () => {
