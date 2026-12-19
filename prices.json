@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18",
+  "fetched_at": "2026-12-19",
   "items": [
     {
       "category": "米・穀物",
@@ -9,7 +9,8 @@
       "query": "コシヒカリ 5kg",
       "store": "越後雪国地酒連峰",
       "url": "https://store.shopping.yahoo.co.jp/yokogoshi/kome-5kg-007.html",
-      "shipping": "送料無料"
+      "shipping": "送料無料",
+      "prev_price": 3270
     },
     {
       "category": "乳製品・卵",
@@ -37,7 +38,7 @@
       "category": "パン",
       "jan_code": "",
       "name": "ヤマザキ ふんわり食パン 6枚切り×3個 山崎製パン",
-      "price": 2055,
+      "price": 2165,
       "query": "食パン 6枚",
       "store": "ビッグマロン",
       "url": "https://store.shopping.yahoo.co.jp/bigmaron-store/s-b00cu5ibww-20251210.html",
@@ -116,8 +117,8 @@
       "name": "味の素 ギョーザ 23gｘ12個 276g 　冷凍食品　詰合せ10kgまで同発送　",
       "price": 388,
       "query": "味の素 冷凍餃子",
-      "store": "食品&酒プロマートワールド",
-      "url": "https://store.shopping.yahoo.co.jp/promart-no1/reito-sozai12.html",
+      "store": "お酒の元気屋",
+      "url": "https://store.shopping.yahoo.co.jp/sakenogenkiya/reito-sozai12.html",
       "prev_price": 388,
       "shipping": "設定なし"
     },
