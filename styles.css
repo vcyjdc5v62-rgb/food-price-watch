@@ -54,6 +54,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 20px 16px 40px; }
   margin-top: 6px; text-align: center; background: #2e7d32; color: #fff;
   text-decoration: none; padding: 9px; border-radius: 10px; font-size: 14px;
 }
+.buy.amazon { background: #e47911; }
 .empty { text-align: center; color: #607058; }
 .watch { margin-top: 36px; background: #fff; border: 1px solid #e0e8da; border-radius: 14px; padding: 16px; }
 .watch h2 { margin: 0 0 8px; font-size: 18px; }

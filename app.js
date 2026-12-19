@@ -107,7 +107,8 @@ function render() {
       ${diffBadge(i)}
       ${shippingBadge(i)}
       <p class="store">${esc(i.store)}</p>
-      <a class="buy" href="${esc(i.url)}" target="_blank" rel="noopener sponsored">商品を見る</a>`;
+      <a class="buy" href="${esc(i.url)}" target="_blank" rel="noopener sponsored">商品を見る</a>
+      <a class="buy amazon" href="${esc(amazonUrl(i))}" target="_blank" rel="noopener sponsored">Amazonで探す</a>`;
     card.querySelector(".star").addEventListener("click", () => {
       if (state.watch.has(i.url)) state.watch.delete(i.url);
       else state.watch.add(i.url);
@@ -140,6 +141,14 @@ const VC_BASE = "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789335
 function affiliateUrl(u) {
   if (!u || u.startsWith("https://ck.jp.ap.valuecommerce.com/")) return u;
   return VC_BASE + encodeURIComponent(u);
+}
+
+// Amazonアソシエイトの検索リンク。品目の query（なければ商品名）で検索する。
+const AMAZON_TAG = "kouki2308-22";
+
+function amazonUrl(i) {
+  const q = i.query || i.name || "";
+  return `https://www.amazon.co.jp/s?k=${encodeURIComponent(q)}&tag=${AMAZON_TAG}`;
 }
 
 async function load() {
