@@ -15,6 +15,23 @@ function yen(n) {
   return "¥" + Number(n).toLocaleString("ja-JP");
 }
 
+// prices.json 由来の文字列を innerHTML に入れる前にエスケープする。
+// データ側に "P&amp;G" のようなエンティティが残っている場合があるため、
+// 基本エンティティを先にデコードしてからエスケープし、二重エスケープを防ぐ。
+function esc(s) {
+  return String(s ?? "")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 // prev_price は、同一出品か、同一JANで入数表記も一致する場合だけ
 // 日次更新側で付与される（代表商品の入れ替わりによる見かけの変動を出さないため）。
 function diffBadge(i) {
@@ -82,15 +99,15 @@ function render() {
     const watched = state.watch.has(i.url);
     card.innerHTML = `
       <div class="card-top">
-        <span class="cat">${i.category}</span>
+        <span class="cat">${esc(i.category)}</span>
         <button class="star" aria-label="買い物メモに追加">${watched ? "★" : "☆"}</button>
       </div>
-      <h3>${i.name}</h3>
+      <h3>${esc(i.name)}</h3>
       <p class="price">${yen(i.price)}</p>
       ${diffBadge(i)}
       ${shippingBadge(i)}
-      <p class="store">${i.store}</p>
-      <a class="buy" href="${i.url}" target="_blank" rel="noopener sponsored">商品を見る</a>`;
+      <p class="store">${esc(i.store)}</p>
+      <a class="buy" href="${esc(i.url)}" target="_blank" rel="noopener sponsored">商品を見る</a>`;
     card.querySelector(".star").addEventListener("click", () => {
       if (state.watch.has(i.url)) state.watch.delete(i.url);
       else state.watch.add(i.url);
