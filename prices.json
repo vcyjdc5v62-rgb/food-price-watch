@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20",
+  "fetched_at": "2026-12-21",
   "items": [
     {
       "category": "米・穀物",
@@ -103,13 +103,12 @@
     {
       "category": "大豆・納豆",
       "jan_code": "4901160010143",
-      "name": "[冷蔵] タカノフーズ おかめ納豆 極小粒ミニ3 たれ・からし付 50g×3P×3個",
-      "price": 578,
+      "name": "[冷蔵] タカノフーズ おかめ納豆 極小粒ミニ3 たれ・からし付 50g×3P×5個",
+      "price": 810,
       "query": "おかめ納豆",
       "store": "Smile Spoon",
-      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7071987-0003.html",
-      "shipping": "設定なし",
-      "prev_price": 578
+      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7071987-0005.html",
+      "shipping": "設定なし"
     },
     {
       "category": "冷凍食品",
@@ -117,8 +116,8 @@
       "name": "味の素 ギョーザ 23gｘ12個 276g 　冷凍食品　詰合せ10kgまで同発送　",
       "price": 388,
       "query": "味の素 冷凍餃子",
-      "store": "お酒の元気屋",
-      "url": "https://store.shopping.yahoo.co.jp/sakenogenkiya/reito-sozai12.html",
+      "store": "食品&酒プロマートワールド",
+      "url": "https://store.shopping.yahoo.co.jp/promart-no1/reito-sozai12.html",
       "shipping": "設定なし",
       "prev_price": 388
     },
@@ -216,8 +215,8 @@
       "name": "大王製紙 エリエール ティシュー 180組 5箱パック ボックスティッシュ 日本製 まとめ買い",
       "price": 510,
       "query": "エリエール ティッシュ 5箱",
-      "store": "B-サプライズ",
-      "url": "https://store.shopping.yahoo.co.jp/b-surprisep/4902011713619.html",
+      "store": "Bサプライズ(ベイシア電器)",
+      "url": "https://store.shopping.yahoo.co.jp/beisiadenki/4902011713619.html",
       "shipping": "設定なし",
       "prev_price": 510
     },
@@ -229,7 +228,8 @@
       "query": "トイレットペーパー 12ロール ダブル",
       "store": "JetPrice",
       "url": "https://store.shopping.yahoo.co.jp/jetprice/b78120.html",
-      "shipping": "設定なし"
+      "shipping": "設定なし",
+      "prev_price": 759
     },
     {
       "category": "日用品",
