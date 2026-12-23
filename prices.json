@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22",
+  "fetched_at": "2026-12-23",
   "items": [
     {
       "category": "米・穀物",
@@ -71,11 +71,12 @@
       "category": "飲料",
       "jan_code": "",
       "name": "あすつく 送料無料 コカ・コーラ 500ml×1ケース/24本",
-      "price": 2387,
+      "price": 2435,
       "query": "コカ・コーラ 500ml 24本",
       "store": "リカーBOSS 2号店",
       "url": "https://store.shopping.yahoo.co.jp/liquor-boss2/02696.html",
-      "shipping": "送料無料"
+      "shipping": "送料無料",
+      "prev_price": 2387
     },
     {
       "category": "飲料",
@@ -102,11 +103,11 @@
     {
       "category": "大豆・納豆",
       "jan_code": "4901160010143",
-      "name": "[冷蔵] タカノフーズ おかめ納豆 極小粒ミニ3 たれ・からし付 50g×3P×3個",
-      "price": 578,
+      "name": "[冷蔵] タカノフーズ おかめ納豆 極小粒ミニ3 たれ・からし付 50g×3P×5個",
+      "price": 810,
       "query": "おかめ納豆",
       "store": "Smile Spoon",
-      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7071987-0003.html",
+      "url": "https://store.shopping.yahoo.co.jp/smilespoon/7071987-0005.html",
       "shipping": "設定なし"
     },
     {
@@ -173,7 +174,7 @@
       "store": "LOHACO by アスクル",
       "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn18230/",
       "shipping": "設定なし",
-      "prev_price": 398
+      "prev_price": 458
     },
     {
       "category": "缶詰",
