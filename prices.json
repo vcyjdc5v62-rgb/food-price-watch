@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27",
+  "fetched_at": "2026-12-28",
   "items": [
     {
       "category": "米・穀物",
@@ -76,7 +76,7 @@
       "store": "リカーBOSS 2号店",
       "url": "https://store.shopping.yahoo.co.jp/liquor-boss2/02696.html",
       "shipping": "送料無料",
-      "prev_price": 2816
+      "prev_price": 2761
     },
     {
       "category": "飲料",
@@ -117,8 +117,8 @@
       "name": "味の素 ギョーザ 23gｘ12個 276g 　冷凍食品　詰合せ10kgまで同発送　",
       "price": 388,
       "query": "味の素 冷凍餃子",
-      "store": "お酒の元気屋",
-      "url": "https://store.shopping.yahoo.co.jp/sakenogenkiya/reito-sozai12.html",
+      "store": "食品&酒プロマートワールド",
+      "url": "https://store.shopping.yahoo.co.jp/promart-no1/reito-sozai12.html",
       "shipping": "設定なし",
       "prev_price": 388
     },
@@ -216,8 +216,8 @@
       "name": "大王製紙 エリエール ティシュー 180組 5箱パック ボックスティッシュ 日本製 まとめ買い",
       "price": 510,
       "query": "エリエール ティッシュ 5箱",
-      "store": "Bサプライズ(ベイシア電器)",
-      "url": "https://store.shopping.yahoo.co.jp/beisiadenki/4902011713619.html",
+      "store": "B-サプライズ",
+      "url": "https://store.shopping.yahoo.co.jp/b-surprisep/4902011713619.html",
       "shipping": "設定なし",
       "prev_price": 510
     },
